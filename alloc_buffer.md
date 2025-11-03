@@ -2,21 +2,21 @@
 
 Allocates and fills the map buffer by reading lines from the map file. Each line is trimmed and stored in the buffer array. Handles memory allocation errors and file reading errors.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type       | Description |
 |-----------|------------|-------------|
 | `data`    | `t_data *` | Pointer to the main data structure containing file descriptor and map buffer. Must be non-NULL. |
 | `i`       | `int *`    | Pointer to the current index in the buffer where the line should be stored. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `1`          | Lines successfully read and stored in the buffer. |
 | `-1`         | Invalid input (`data` is NULL). |
 
-## Description
+## 📖 Description
 
 The `alloc_buffer` function performs the following steps:
 
