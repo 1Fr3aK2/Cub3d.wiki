@@ -13,20 +13,20 @@ Parses the map data from the buffer, loads textures, and sets up the map structu
 | Return value | Description |
 |--------------|-------------|
 | `true` | Map parsed successfully, textures loaded, and map structure initialized. |
-| `false` | Parsing failed due to invalid data pointer, missing textures, or map setup error. Function calls `exit_error` with the relevant error message. |
+| `false` | Parsing failed due to invalid data pointer, missing textures, or map setup error. Function calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) with the relevant error message. |
 
 ## Description
 
 The `parse_map` function performs the following steps:
 
-1. Checks if the `data` pointer is valid. If not, calls `exit_error` and returns `false`.
+1. Checks if the `data` pointer is valid. If not, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) and returns `false`.
 2. Iterates over the map buffer lines until all textures are loaded using `check_load_textures`.
-   - If a buffer line is `NULL`, triggers an error via `exit_error`.
+   - If a buffer line is `NULL`, triggers an error via [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
    - Skips empty lines.
    - Processes non-empty lines to set textures using `set_texture` after replacing tabs.
-   - If texture setup fails, calls `exit_error`.
-3. After loading textures, sets up the actual map structure using `set_map`. If this fails, calls `exit_error` and returns `false`.
-4. Calculates and stores the map height using `ft_stralen`.
+   - If texture setup fails, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
+3. After loading textures, sets up the actual map structure using `set_map`. If this fails, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) and returns `false`.
+4. Calculates and stores the map height using [`ft_stralen`](https://github.com/1Fr3aK2/Cub3d/wiki/ft_stralen).
 5. Returns `true` on successful parsing and map setup.
 
 ## Example Usage
