@@ -2,19 +2,19 @@
 
 This function verifies that all textures and color values in a map structure are valid.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                          |
 |-----------|----------|------------------------------------------------------|
 | `map`     | `t_map*` | A pointer to the map structure containing textures and color values. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                                |
 |--------------|------------------------------------------------------------|
 | `bool`       | Returns `true` if all textures and color values are valid, otherwise returns `false`. |
 
-## Description
+## 📖 Description
 
 The `check_textures` function checks whether all textures and color values in a map are valid:
 
@@ -25,7 +25,7 @@ The `check_textures` function checks whether all textures and color values in a 
 
 This function ensures that the map is fully configured with valid textures and colors before further processing.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_map map = {0};
