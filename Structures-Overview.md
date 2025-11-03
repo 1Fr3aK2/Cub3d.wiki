@@ -2,7 +2,7 @@
 
 This section defines constants and structures used for representing a 2D map, its textures, and file handling.
 
-## Constants
+## ⚙️ Constants
 
 | Constant | Type | Description |
 |----------|------|-------------|
@@ -16,9 +16,9 @@ This section defines constants and structures used for representing a 2D map, it
 | `EAST` | `char` | Character representing east orientation (`'E'`). |
 | `PLAYER` | `char*` | String containing all player orientation characters (`"NSWE"`). |
 
-## Structures
+## 🧩 Structures
 
-### t_file
+### 🗃️ t_file
 
 This structure is used to store file information, such as a file descriptor.
 
@@ -26,7 +26,7 @@ This structure is used to store file information, such as a file descriptor.
 |-------|------|-------------|
 | `fd`  | `int` | File descriptor used for reading map files. |
 
-### t_map
+### 🗺️ t_map
 
 This structure represents the map and its associated textures.
 
