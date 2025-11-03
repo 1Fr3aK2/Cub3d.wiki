@@ -26,7 +26,7 @@ The `alloc_buffer` function performs the following steps:
    - Trims the newline character from the line using `ft_strtrim`.  
    - Stores the trimmed string in `data->map.buffer[*i]`.  
    - Frees the original line memory.  
-4. Handles allocation failures or read errors by calling [`exit_error`]() with an appropriate error message.  
+4. Handles allocation failures or read errors by calling [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) with an appropriate error message.  
 5. Increments the index `*i` after processing each line.  
 6. Returns `1` when all lines are successfully stored in the buffer.
 
