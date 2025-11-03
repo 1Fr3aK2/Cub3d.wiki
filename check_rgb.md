@@ -2,19 +2,19 @@
 
 This function checks if a given string represents a valid RGB color value in the format "R,G,B", where R, G, and B are integers in the range 0-255.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type   | Description                                           |
 |-----------|--------|-------------------------------------------------------|
 | `rgb`     | `char*`| A string representing the RGB values separated by commas. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                               |
 |--------------|-----------------------------------------------------------|
 | `bool`       | Returns `true` if the input string represents a valid RGB value, or `false` otherwise. |
 
-## Description
+## 📖 Description
 
 The `check_rgb` function validates whether the input string is a correctly formatted RGB value:
 
@@ -26,7 +26,7 @@ The `check_rgb` function validates whether the input string is a correctly forma
 
 The function ensures both the format and the numeric validity of the RGB components.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 char *color = "255,128,64";
