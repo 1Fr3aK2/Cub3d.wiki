@@ -19,7 +19,7 @@ This function checks if there is exactly one player character in the map and val
 The `check_player` function verifies that a game map contains exactly one player character and only valid characters. 
 
 - First, it checks if the `map` pointer is `NULL`. If so, it returns `false`.
-- It then calls [`check_valid_chars](https://github.com/1Fr3aK2/Cub3d/wiki/check_valid_chars)`(map)` to ensure that all characters in the map are valid. If invalid characters are found, it returns `false`.
+- It then calls [`check_valid_chars`](https://github.com/1Fr3aK2/Cub3d/wiki/check_valid_chars)`(map)` to ensure that all characters in the map are valid. If invalid characters are found, it returns `false`.
 - The function iterates through each cell of the 2D map array, counting occurrences of player characters defined in the `PLAYER` array.
 - If more than one player character is found, the function immediately returns `false`.
 - After scanning the entire map, if no player character is found, it also returns `false`.
