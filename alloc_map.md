@@ -2,20 +2,20 @@
 
 This function allocates memory for a map structure, filling it with data from a buffer. It copies each line from the buffer into the newly allocated memory for the map.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type       | Description                                                        |
 |-----------|------------|--------------------------------------------------------------------|
 | `map`     | `t_map*`   | A pointer to the map structure, which will hold the allocated map. |
 | `i`       | `int*`     | A pointer to an integer that keeps track of the current position in the buffer. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                              |
 |--------------|----------------------------------------------------------|
 | `bool`       | Returns `true` if memory allocation and copying were successful, `false` otherwise. |
 
-## Description
+## 📖 Description
 
 The `alloc_map` function allocates memory for a map structure by copying the contents of the `buffer` field into a newly allocated array of strings. It processes the buffer starting from the index specified by the value pointed to by `i`. The function performs the following steps:
 
@@ -26,7 +26,7 @@ The `alloc_map` function allocates memory for a map structure by copying the con
 - After successfully copying all lines, it frees the original `map->buffer` and sets it to `NULL`.
 - Finally, if everything completes without errors, the function returns `true`.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_map map = {0}; // Initialize the map structure
