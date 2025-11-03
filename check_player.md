@@ -2,19 +2,19 @@
 
 This function checks if there is exactly one player character in the map and validates the characters in the map.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                                   |
 |-----------|----------|---------------------------------------------------------------|
 | `map`     | `t_map*` | A pointer to the map structure containing the game map data. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                                                 |
 |--------------|-----------------------------------------------------------------------------|
 | `bool`       | Returns `true` if exactly one player is present and all characters are valid, otherwise `false`. |
 
-## Description
+## 📖 Description
 
 The `check_player` function verifies that a game map contains exactly one player character and only valid characters. 
 
@@ -25,7 +25,7 @@ The `check_player` function verifies that a game map contains exactly one player
 - After scanning the entire map, if no player character is found, it also returns `false`.
 - Only if exactly one player character exists and all characters are valid, the function returns `true`.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_map map = load_map("map.txt"); // Assume load_map loads the map into the t_map structure
