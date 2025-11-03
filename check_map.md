@@ -2,19 +2,19 @@
 
 This function validates the map structure by performing several checks, including character validation, player presence, memory allocation, map boundaries, and texture configuration.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                 |
 |-----------|----------|---------------------------------------------|
 | `map`     | `t_map*` | A pointer to the map structure to be checked. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                                   |
 |--------------|---------------------------------------------------------------|
 | `bool`       | Returns `true` if all checks pass and the map is valid, or `false` if any check fails. |
 
-## Description
+## 📖 Description
 
 The `check_map` function performs a series of validations on the given map structure:
 
@@ -30,7 +30,7 @@ If any of these checks fail, the function returns `false`. If all checks pass su
 - The function acts as a high-level validator that orchestrates multiple lower-level checks for map integrity.
 - It ensures both memory safety and game logic correctness before the map is used.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_map map; 
