@@ -2,19 +2,19 @@
 
 Frees all dynamically allocated memory associated with the main `t_data` structure, including the map and file data. Ensures that no memory leaks occur when the program terminates or resets data.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `data` | `t_data *` | Pointer to the main data structure containing map and file information. Can be `NULL`. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `void` | The function does not return a value. Frees resources if `data` is valid. |
 
-## Description
+## 📖 Description
 
 The `free_all` function performs the following steps:
 
@@ -24,7 +24,7 @@ The `free_all` function performs the following steps:
 
 This function centralizes cleanup of memory associated with the main data structure, preventing memory leaks and ensuring safe program termination.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
