@@ -2,20 +2,20 @@
 
 Checks whether all required textures and color values are loaded in the map structure.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description |
 |-----------|----------|-------------|
 | `map`     | `t_map *` | Pointer to the map structure containing texture paths and color information. Must be non-NULL. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `true`       | All required textures (`north`, `south`, `east`, `west`) and color values (`ceiling`, `floor`) are present. |
 | `false`      | The `map` pointer is NULL, or one or more textures or color values are missing. |
 
-## Description
+## 📖 Description
 
 The `check_load_textures` function verifies that a given `t_map` structure has all the necessary resources loaded for rendering the map:
 
@@ -26,7 +26,7 @@ The `check_load_textures` function verifies that a given `t_map` structure has a
 
 > Note: This function does **not** perform any memory allocation or file validation; it only checks for non-NULL pointers in the structure.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_map map;
