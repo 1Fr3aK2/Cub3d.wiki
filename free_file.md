@@ -2,19 +2,19 @@
 
 This function releases resources associated with a `t_file` structure, specifically closing the file descriptor if it is open.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                    |
 |-----------|----------|------------------------------------------------|
 | `file`    | `t_file*`| A pointer to a `t_file` structure to be freed. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                          |
 |--------------|--------------------------------------|
 | `void`       | This function does not return a value. It closes the file descriptor if open. |
 
-## Description
+## 📖 Description
 
 The `free_file` function checks whether the given `t_file` pointer is valid. If the structure exists and its file descriptor (`fd`) is open (i.e., greater than or equal to 0), the function closes the file descriptor using `close()` and sets it to `-1` to indicate it is no longer valid.
 
@@ -22,7 +22,7 @@ The `free_file` function checks whether the given `t_file` pointer is valid. If 
 - Prevents resource leaks by closing the file if it is still open.
 - Safe to call with a `NULL` pointer; in that case, the function does nothing.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_file myfile;
