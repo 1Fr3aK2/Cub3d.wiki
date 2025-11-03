@@ -2,20 +2,20 @@
 
 Reads all lines from a map file and counts the total number of lines, storing the result in the map structure.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter   | Type       | Description |
 |------------|------------|-------------|
 | `data`     | `t_data *` | Pointer to the main data structure where the map information will be stored. Must be non-NULL. |
 | `file_name`| `char *`   | Path to the map file to be read. Must be a valid string and the file must exist. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `void`       | The function does not return a value. On failure, it calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) and terminates the program. |
 
-## Description
+## 📖 Description
 
 The `get_lines` function performs the following steps:
 
@@ -29,7 +29,7 @@ The `get_lines` function performs the following steps:
 
 This function ensures that the map structure has an accurate line count (`height`) and prepares the program to process the map data.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
