@@ -2,14 +2,14 @@
 
 Initializes the map by loading it from a file, parsing its contents, and performing validation.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `file` | `char *` | Path to the map file to be loaded. Must be a valid string ending with the correct map extension. |
 | `data` | `t_data *` | Pointer to the main data structure where map and file information will be stored. Must be non-NULL. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
@@ -18,7 +18,7 @@ Initializes the map by loading it from a file, parsing its contents, and perform
 
 > Note: If the map is invalid after parsing, the function will call `exit_error()` and terminate the program.
 
-## Description
+## 📖 Description
 
 The `init_map` function performs the following steps:
 
@@ -29,7 +29,7 @@ The `init_map` function performs the following steps:
 5. Validates the map structure using [`check_map`](https://github.com/1Fr3aK2/Cub3d/wiki/check_map). If validation fails, the program exits with an error message using [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).  
 6. Frees temporary resources allocated during parsing with [`free_all`](https://github.com/1Fr3aK2/Cub3d/wiki/free_all).  
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
