@@ -22,7 +22,7 @@ The `alloc_map` function allocates memory for a map structure by copying the con
 - First, it checks if the `map`, `map->buffer`, or `i` are `NULL`, or if the value pointed to by `i` is negative. If any of these conditions are met, the function returns `false`.
 - The function allocates memory for `map->map` using `ft_calloc`, where the size is determined by the number of lines in the `map->buffer` minus the value of `i`, plus one for the null terminator.
 - It then loops through the buffer starting at the position indicated by `i`, copying each line into `map->map` using `ft_strdup`.
-- If memory allocation fails during the copying process, it prints an error message, frees the already allocated lines using `free_arr`, and returns `false`.
+- If memory allocation fails during the copying process, it prints an error message, frees the already allocated lines using [`free_arr`](https://github.com/1Fr3aK2/Cub3d/wiki/free_arr), and returns `false`.
 - After successfully copying all lines, it frees the original `map->buffer` and sets it to `NULL`.
 - Finally, if everything completes without errors, the function returns `true`.
 
