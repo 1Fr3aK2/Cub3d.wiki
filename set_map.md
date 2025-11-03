@@ -2,20 +2,20 @@
 
 This function processes the map data and allocates memory for it based on the given input. It checks if the input map structure is valid and processes the map buffer to calculate its length before allocating memory.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                                     |
 |-----------|----------|-----------------------------------------------------------------|
 | `map`     | `t_map*` | A pointer to the map structure containing the map data.         |
 | `i`       | `int`    | The index to start processing from in the map buffer.           |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                  |
 |--------------|----------------------------------------------|
 | `bool`       | Returns `true` if the map was successfully processed and memory was allocated, or `false` in case of an error. |
 
-## Description
+## 📖 Description
 
 The `set_map` function is responsible for processing the map data stored in the `map` structure's `buffer`. The function checks for valid input and processes the buffer to determine the length of the map data. It then allocates memory for the map using the [`alloc_map`](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_map) function.
 
@@ -25,7 +25,7 @@ The `set_map` function is responsible for processing the map data stored in the 
 - The function then calculates the final length of the map and calls [`alloc_map`](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_map) to allocate memory for the map.
 - If memory allocation fails, the function returns `false`. If all operations succeed, it returns `true`.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_map map = {0}; // Initialize a map structure
