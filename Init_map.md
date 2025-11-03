@@ -1,19 +1,15 @@
-### **`int init_map(char *file, t_data *data)`**
+# 📝 init_map
 
 Initializes the map by loading it from a file, parsing its contents, and performing validation.
 
----
-
-#### **Parameters**
+## Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `file` | `char *` | Path to the map file to be loaded. Must be a valid string ending with the correct map extension. |
 | `data` | `t_data *` | Pointer to the main data structure where map and file information will be stored. Must be non-NULL. |
 
----
-
-#### **Returns**
+## Returns
 
 | Return value | Description |
 |--------------|-------------|
@@ -22,22 +18,18 @@ Initializes the map by loading it from a file, parsing its contents, and perform
 
 > Note: If the map is invalid after parsing, the function will call `exit_error()` and terminate the program.
 
----
-
-#### **Description**
+## Description
 
 The `init_map` function performs the following steps:
 
 1. Validates input parameters (`file` and `data`).  
-2. Checks that the map file has the correct name and extension using [`check_map_name()`](#check_map_name).  
-3. Reads the lines of the file into memory with [`get_lines()`](#get_lines).  
-4. Loads and parses the map into the `data->map` structure via [`get_map()`](#get_map).  
-5. Validates the map structure using [`check_map()`](#check_map). If validation fails, the program exits with an error message using [`exit_error()`](#exit_error).  
-6. Frees temporary resources allocated during parsing with [`free_all()`](#free_all).  
+2. Checks that the map file has the correct name and extension using [`check_map_name`](check_map_name).  
+3. Reads the lines of the file into memory with [`get_lines`](#get_lines).  
+4. Loads and parses the map into the `data->map` structure via [`get_map`](#get_map).  
+5. Validates the map structure using [`check_map`](#check_map). If validation fails, the program exits with an error message using [`exit_error`](#exit_error).  
+6. Frees temporary resources allocated during parsing with [`free_all`](#free_all).  
 
----
-
-#### **Example Usage**
+## Example Usage
 
 ```c
 t_data data;
