@@ -2,19 +2,19 @@
 
 Initializes a `t_data` structure by setting all its bytes to zero. This ensures that all fields are in a clean state before being used.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                      |
 |-----------|----------|--------------------------------------------------|
 | `data`    | `t_data *` | Pointer to the structure to initialize. Must be non-NULL. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `void`       | The function does not return a value.          |
 
-## Description
+## 📖 Description
 
 The `init_struct` function performs the following:
 
@@ -23,7 +23,7 @@ The `init_struct` function performs the following:
 
 This function is typically called **before any other operation that populates or manipulates the `t_data` structure**, to prevent undefined behavior caused by uninitialized memory.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
