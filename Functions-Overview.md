@@ -8,6 +8,7 @@ This page provides an index of all documented functions. Click on a function to 
 - [init_map](https://github.com/1Fr3aK2/Cub3d/wiki/Init_map)
 - [exit_error](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)
 - [free_all](https://github.com/1Fr3aK2/Cub3d/wiki/free_all)
+- [init_struct](https://github.com/1Fr3aK2/Cub3d/wiki/_new)
 ---
 
 > ⚡ Tip: To add a new function, create a new page for it (e.g., `new_function_name`) and add a link here.
