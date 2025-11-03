@@ -43,7 +43,7 @@ This structure represents the map and its associated textures.
 | `ceiling`  | `char*`  | Path to the ceiling texture. |
 | `height`   | `int`    | Number of rows in the map. |
 
-## Description
+## 📖 Description
 
 These constants and structures provide the foundation for reading, storing, and processing a 2D map for a game or rendering engine.  
 
@@ -51,7 +51,7 @@ These constants and structures provide the foundation for reading, storing, and 
 - `t_file` abstracts file operations.  
 - `t_map` holds the map layout, texture paths, and related temporary buffers used during parsing and validation.  
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_file file;
