@@ -2,20 +2,20 @@
 
 Terminates the program with an error message and performs cleanup of allocated resources.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type      | Description |
 |-----------|-----------|-------------|
 | `data`    | `t_data *` | Pointer to the main data structure. If not `NULL`, it will be freed before exiting. |
 | `str`     | `char *`   | Error message to display. If `NULL`, a generic "Error" message is printed. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `void`       | The function does not return. The program terminates with exit code 1. |
 
-## Description
+## 📖 Description
 
 The `exit_error` function is used to handle fatal errors in the program. It performs the following steps:
 
@@ -26,7 +26,7 @@ The `exit_error` function is used to handle fatal errors in the program. It perf
 
 This function ensures that all allocated resources are freed and that the program exits cleanly in case of errors.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
