@@ -2,20 +2,20 @@
 
 Parses the map data from the buffer, loads textures, and sets up the map structure for the program.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `data` | `t_data *` | Pointer to the main data structure containing the map buffer and map structure. Must be non-NULL. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `true` | Map parsed successfully, textures loaded, and map structure initialized. |
 | `false` | Parsing failed due to invalid data pointer, missing textures, or map setup error. Function calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) with the relevant error message. |
 
-## Description
+## 📖 Description
 
 The `parse_map` function performs the following steps:
 
@@ -29,7 +29,7 @@ The `parse_map` function performs the following steps:
 4. Calculates and stores the map height using [`ft_stralen`](https://github.com/1Fr3aK2/Cub3d/wiki/ft_stralen).
 5. Returns `true` on successful parsing and map setup.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
