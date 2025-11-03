@@ -4,7 +4,7 @@ This page provides an index of all documented functions. Click on a function to 
 
 ## Functions List
 
-- [check_map_name](check_map_name)
+- [check_map_name](https://github.com/1Fr3aK2/Cub3d/wiki/check_map_name)
 - [init_map](init_map)
 
 ---
