@@ -2,7 +2,7 @@
 
 This function performs a flood fill algorithm on the map to check if the map is properly enclosed and valid. It recursively marks reachable positions and ensures there are no leaks to the outside of the map.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type    | Description                                                       |
 |-----------|---------|-------------------------------------------------------------------|
@@ -10,13 +10,13 @@ This function performs a flood fill algorithm on the map to check if the map is 
 | `i`       | `int`   | The current row index in the map.                                 |
 | `j`       | `int`   | The current column index in the map.                              |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                                |
 |--------------|------------------------------------------------------------|
 | `bool`       | Returns `true` if the flood fill successfully reaches only valid positions (the map is enclosed), `false` otherwise. |
 
-## Description
+## 📖 Description
 
 The `flood_fill_map` function checks if a 2D map is fully enclosed using a recursive flood fill algorithm. It starts from a given position `(i, j)` and marks visited positions in a temporary map to avoid revisiting. The function considers the following rules:
 
@@ -27,7 +27,7 @@ The `flood_fill_map` function checks if a 2D map is fully enclosed using a recur
 
 This function is typically used to validate that the map is properly surrounded by walls and there are no unintended gaps.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_map map; 
