@@ -2,20 +2,20 @@
 
 This function checks if a specific character exists within a given string.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type   | Description                          |
 |-----------|--------|--------------------------------------|
 | `arr`     | `char*`| The input string to be searched.      |
 | `c`       | `char` | The character to search for in the string. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                         |
 |--------------|-----------------------------------------------------|
 | `bool`       | Returns `true` if the character is found, `false` otherwise. |
 
-## Description
+## 📖 Description
 
 The `is_valid` function iterates through each character of the input string `arr` to check if the character `c` exists in the string.
 
@@ -23,7 +23,7 @@ The `is_valid` function iterates through each character of the input string `arr
 - If it finds the character `c` in the string, it immediately returns `true`.
 - If the loop completes without finding the character, it returns `false`.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 char *str = "hello";
