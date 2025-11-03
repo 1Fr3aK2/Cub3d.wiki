@@ -23,10 +23,10 @@ Initializes the map by loading it from a file, parsing its contents, and perform
 The `init_map` function performs the following steps:
 
 1. Validates input parameters (`file` and `data`).  
-2. Checks that the map file has the correct name and extension using [`check_map_name`](check_map_name).  
-3. Reads the lines of the file into memory with [`get_lines`](#get_lines).  
-4. Loads and parses the map into the `data->map` structure via [`get_map`](#get_map).  
-5. Validates the map structure using [`check_map`](#check_map). If validation fails, the program exits with an error message using [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).  
+2. Checks that the map file has the correct name and extension using [`check_map_name`](https://github.com/1Fr3aK2/Cub3d/wiki/check_map_name).  
+3. Reads the lines of the file into memory with [`get_lines`](https://github.com/1Fr3aK2/Cub3d/wiki/get_lines).  
+4. Loads and parses the map into the `data->map` structure via [`get_map`](https://github.com/1Fr3aK2/Cub3d/wiki/get_map).  
+5. Validates the map structure using [`check_map`](https://github.com/1Fr3aK2/Cub3d/wiki/check_map). If validation fails, the program exits with an error message using [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).  
 6. Frees temporary resources allocated during parsing with [`free_all`](https://github.com/1Fr3aK2/Cub3d/wiki/free_all).  
 
 ## Example Usage
