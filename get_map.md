@@ -2,20 +2,20 @@
 
 Loads the map from a file into memory, performing all necessary validation and parsing.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter    | Type       | Description |
 |--------------|------------|-------------|
 | `file_name`  | `char *`   | Path to the map file to be loaded. Must be a valid string. |
 | `data`       | `t_data *` | Pointer to the main data structure where map and file information will be stored. Must be non-NULL and have a valid `map.height`. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `void`       | The function does not return. If any error occurs (invalid pointer, file cannot be opened, memory allocation failure, or parsing error), it calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)() and terminates the program. |
 
-## Description
+## 📖 Description
 
 The `get_map` function performs the following steps:
 
@@ -29,7 +29,7 @@ The `get_map` function performs the following steps:
 
 This function ensures that the map is fully loaded into memory, properly allocated, and correctly parsed before use by other parts of the program.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
