@@ -2,19 +2,19 @@
 
 This function checks whether all characters in the map are valid according to a predefined set of allowed characters.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type   | Description                                  |
 |-----------|--------|----------------------------------------------|
 | `map`     | `t_map*` | Pointer to the map structure to validate.    |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                               |
 |--------------|-----------------------------------------------------------|
 | `bool`       | Returns `true` if all characters in the map are valid, `false` otherwise. |
 
-## Description
+## 📖 Description
 
 The `check_valid_chars` function iterates through each element of the 2D map array and compares it against a predefined set of valid characters (`VALID_CHARS`). 
 
@@ -24,7 +24,7 @@ The `check_valid_chars` function iterates through each element of the 2D map arr
 - If any character is not in the valid set, the function immediately returns `false`.
 - If all characters are valid, the function returns `true`.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 if (check_valid_chars(&map)) {
