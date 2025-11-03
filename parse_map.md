@@ -20,7 +20,7 @@ Parses the map data from the buffer, loads textures, and sets up the map structu
 The `parse_map` function performs the following steps:
 
 1. Checks if the `data` pointer is valid. If not, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) and returns `false`.
-2. Iterates over the map buffer lines until all textures are loaded using `check_load_textures`.
+2. Iterates over the map buffer lines until all textures are loaded using [`check_load_textures`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
    - If a buffer line is `NULL`, triggers an error via [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
    - Skips empty lines.
    - Processes non-empty lines to set textures using [`set_texture`](https://github.com/1Fr3aK2/Cub3d/wiki/set_texture) after replacing tabs.
