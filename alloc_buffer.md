@@ -30,7 +30,7 @@ The `alloc_buffer` function performs the following steps:
 5. Increments the index `*i` after processing each line.  
 6. Returns `1` when all lines are successfully stored in the buffer.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
