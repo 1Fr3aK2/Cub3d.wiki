@@ -23,9 +23,9 @@ The `parse_map` function performs the following steps:
 2. Iterates over the map buffer lines until all textures are loaded using `check_load_textures`.
    - If a buffer line is `NULL`, triggers an error via [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
    - Skips empty lines.
-   - Processes non-empty lines to set textures using `set_texture` after replacing tabs.
+   - Processes non-empty lines to set textures using [`set_texture`](https://github.com/1Fr3aK2/Cub3d/wiki/set_texture) after replacing tabs.
    - If texture setup fails, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
-3. After loading textures, sets up the actual map structure using `set_map`. If this fails, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) and returns `false`.
+3. After loading textures, sets up the actual map structure using [`set_map`](https://github.com/1Fr3aK2/Cub3d/wiki/set_map). If this fails, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) and returns `false`.
 4. Calculates and stores the map height using [`ft_stralen`](https://github.com/1Fr3aK2/Cub3d/wiki/ft_stralen).
 5. Returns `true` on successful parsing and map setup.
 
