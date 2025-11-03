@@ -16,7 +16,7 @@ This function checks the surroundings of a map to ensure that all open spaces an
 
 ## Description
 
-The `check_surroundings` function iterates through each cell of the map to verify that all empty spaces ('0') and player positions are enclosed and accessible. The function uses a flood-fill algorithm implemented in `flood_fill_map` to mark visited positions in `map->temp_map`.
+The `check_surroundings` function iterates through each cell of the map to verify that all empty spaces ('0') and player positions are enclosed and accessible. The function uses a flood-fill algorithm implemented in [`flood_fill_map`](https://github.com/1Fr3aK2/Cub3d/wiki/flood_fill_map) to mark visited positions in `map->temp_map`.
 
 - If the input `map` is `NULL`, the function immediately returns `false`.
 - For each cell in the map, it checks if the cell is an empty space ('0') or a valid player position and whether it has already been visited.
