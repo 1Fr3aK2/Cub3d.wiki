@@ -23,6 +23,22 @@ This page provides an index of all documented functions. Click on a function to 
 - [alloc_map](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_map)
 - [alloc_buffer](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_buffer)
 - [check_map](https://github.com/1Fr3aK2/Cub3d/wiki/check_map)
+- [check_valid_chars](https://github.com/1Fr3aK2/Cub3d/wiki/check_valid_chars)
+- [check_player](https://github.com/1Fr3aK2/Cub3d/wiki/check_player)
+- [alloc_temp_map](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_temp_map)
+- [set_bool](https://github.com/1Fr3aK2/Cub3d/wiki/set_bool)
+- [check_surroundings](https://github.com/1Fr3aK2/Cub3d/wiki/check_surroundings)
+- [is_valid](https://github.com/1Fr3aK2/Cub3d/wiki/is_valid)
+- [flood_fill_map](https://github.com/1Fr3aK2/Cub3d/wiki/flood_fill_map)
+- [check_textures](https://github.com/1Fr3aK2/Cub3d/wiki/check_textures)
+- [verify_texture](https://github.com/1Fr3aK2/Cub3d/wiki/verify_texture)
+- [check_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/check_rgb)
+- [check_range](https://github.com/1Fr3aK2/Cub3d/wiki/check_range)
+- [ft_isnumber](https://github.com/1Fr3aK2/Cub3d/wiki/ft_isnumber)
+- [close_fds](https://github.com/1Fr3aK2/Cub3d/wiki/close_fds)
+- [free_map](https://github.com/1Fr3aK2/Cub3d/wiki/free_map)
+- [free_file](https://github.com/1Fr3aK2/Cub3d/wiki/free_file)
+
 ---
 
 > ⚡ Tip: To add a new function, create a new page for it (e.g., `new_function_name`) and add a link here.
