@@ -13,6 +13,8 @@ This page provides an index of all documented functions. Click on a function to 
 - [get_map](https://github.com/1Fr3aK2/Cub3d/wiki/get_map)
 - [start_buffer](https://github.com/1Fr3aK2/Cub3d/wiki/start_buffer)
 - [alloc_buffer](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_buffer)
+- [parse_map](https://github.com/1Fr3aK2/Cub3d/wiki/parse_map)
+- []()
 ---
 
 > ⚡ Tip: To add a new function, create a new page for it (e.g., `new_function_name`) and add a link here.
