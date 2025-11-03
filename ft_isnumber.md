@@ -2,19 +2,19 @@
 
 This function checks if a given string represents a valid number, meaning all characters in the string are digits.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                |
 |-----------|----------|--------------------------------------------|
 | `str`     | `char*`  | The input string to be checked.            |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                               |
 |--------------|-----------------------------------------------------------|
 | `bool`       | Returns `true` if the string contains only digits, otherwise `false`. |
 
-## Description
+## 📖 Description
 
 The `ft_isnumber` function iterates through each character of the input string to verify whether it is a digit. It returns `true` if all characters are digits, and `false` if any character is not a digit or if the string is `NULL`.
 
@@ -24,7 +24,7 @@ The `ft_isnumber` function iterates through each character of the input string t
 - If a non-digit character is found, the function returns `false`.
 - If the loop completes without finding any non-digit characters, it returns `true`.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 char *str1 = "12345";
