@@ -13,15 +13,15 @@ Reads all lines from a map file and counts the total number of lines, storing th
 
 | Return value | Description |
 |--------------|-------------|
-| `void`       | The function does not return a value. On failure, it calls `exit_error` and terminates the program. |
+| `void`       | The function does not return a value. On failure, it calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error) and terminates the program. |
 
 ## Description
 
 The `get_lines` function performs the following steps:
 
-1. Validates the input parameters (`data` and `file_name`). If either is `NULL`, calls `exit_error`.  
-2. Opens the map file in read-only mode. If the file cannot be opened, calls `exit_error`.  
-3. Reads the first line using `get_next_line()`. If reading fails, calls `exit_error`.  
+1. Validates the input parameters (`data` and `file_name`). If either is `NULL`, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).  
+2. Opens the map file in read-only mode. If the file cannot be opened, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).  
+3. Reads the first line using `get_next_line()`. If reading fails, calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).  
 4. Iterates over each line in the file:
    - Increments `data->map.height` for each line read.
    - Frees the memory allocated for the line after counting it.  
