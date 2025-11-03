@@ -2,19 +2,19 @@
 
 Initializes the map buffer by setting each element to `NULL`. This ensures that the buffer is empty before loading or processing the map data.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `data` | `t_data *` | Pointer to the main data structure containing the map. Must be non-NULL. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |--------------|-------------|
 | `void` | The function does not return any value. If `data` is NULL, the function simply returns without performing any action. |
 
-## Description
+## 📖 Description
 
 The `start_buffer` function iterates over the `buffer` array inside `data->map` and sets each element to `NULL`.  
 This prepares the buffer for subsequent operations, such as loading or parsing the map.  
@@ -27,7 +27,7 @@ Steps performed by the function:
 
 This prevents uninitialized memory from causing undefined behavior when accessing the map buffer later.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
