@@ -17,12 +17,12 @@ This function processes the map data and allocates memory for it based on the gi
 
 ## Description
 
-The `set_map` function is responsible for processing the map data stored in the `map` structure's `buffer`. The function checks for valid input and processes the buffer to determine the length of the map data. It then allocates memory for the map using the `alloc_map` function.
+The `set_map` function is responsible for processing the map data stored in the `map` structure's `buffer`. The function checks for valid input and processes the buffer to determine the length of the map data. It then allocates memory for the map using the [`alloc_map`](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_map) function.
 
 - The function first checks if the `map` pointer is valid and if the index `i` is non-negative. If not, it returns `false`.
 - It calculates the length of the map buffer by skipping any empty lines.
 - It checks if the next valid line exists in the buffer. If not, it returns `false`.
-- The function then calculates the final length of the map and calls `alloc_map` to allocate memory for the map.
+- The function then calculates the final length of the map and calls [`alloc_map`](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_map) to allocate memory for the map.
 - If memory allocation fails, the function returns `false`. If all operations succeed, it returns `true`.
 
 ## Example Usage
