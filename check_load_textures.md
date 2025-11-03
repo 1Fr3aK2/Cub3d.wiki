@@ -1,42 +1,44 @@
 # 📝 check_load_textures
 
-Checks if all required textures and ceiling/floor colors are loaded in the map structure.
+Checks whether all required textures and color values are loaded in the map structure.
 
 ## Parameters
 
-| Parameter | Type     | Description                                      |
-|-----------|----------|--------------------------------------------------|
-| `map`     | `t_map *` | Pointer to the map structure to be validated. Must be non-NULL. |
+| Parameter | Type     | Description |
+|-----------|----------|-------------|
+| `map`     | `t_map *` | Pointer to the map structure containing texture paths and color information. Must be non-NULL. |
 
 ## Returns
 
 | Return value | Description |
 |--------------|-------------|
-| `true`       | All textures (`north`, `south`, `east`, `west`) and ceiling/floor colors are properly loaded. |
-| `false`      | At least one texture or ceiling/floor color is missing, or the `map` pointer is NULL. |
+| `true`       | All required textures (`north`, `south`, `east`, `west`) and color values (`ceiling`, `floor`) are present. |
+| `false`      | The `map` pointer is NULL, or one or more textures or color values are missing. |
 
 ## Description
 
-The `check_load_textures` function verifies that the map structure contains all necessary textures and ceiling/floor colors before starting the game. It performs the following checks:
+The `check_load_textures` function verifies that a given `t_map` structure has all the necessary resources loaded for rendering the map:
 
-1. Checks if the `map` pointer is NULL. If it is, returns `false`.  
-2. Checks that all four wall textures (`north`, `south`, `east`, `west`) are loaded. If any is missing, returns `false`.  
-3. Checks that both ceiling and floor colors are set. If either is missing, returns `false`.  
-4. Returns `true` only if all textures and colors are valid.
+1. Checks if the `map` pointer is NULL; if so, returns `false`.  
+2. Checks that all four wall textures (`north`, `south`, `east`, `west`) are present; if any are missing, returns `false`.  
+3. Checks that both `ceiling` and `floor` color values are set; if either is missing, returns `false`.  
+4. If all checks pass, returns `true`.  
 
-> ⚠️ Note: There was a duplicate check for `map->east` and `map->ceiling` in the original code. Make sure to verify if `map->west` and `map->floor` should be checked instead.
+> Note: This function does **not** perform any memory allocation or file validation; it only checks for non-NULL pointers in the structure.
 
 ## Example Usage
 
 ```c
-t_map my_map;
+t_map map;
+bool result;
 
-// Initialize map and load textures...
-
-if (!check_load_textures(&my_map))
+// Assume map is initialized elsewhere
+result = check_load_textures(&map);
+if (!result)
 {
-    printf("Error: not all textures or colors are loaded.\n");
-    return -1;
+    printf("Error: missing textures or color values.\n");
 }
-
-// Proceed with game initialization
+else
+{
+    printf("All textures and colors loaded successfully.\n");
+}
