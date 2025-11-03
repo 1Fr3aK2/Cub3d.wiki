@@ -10,6 +10,7 @@ This page provides an index of all documented functions. Click on a function to 
 - [free_all](https://github.com/1Fr3aK2/Cub3d/wiki/free_all)
 - [init_struct](https://github.com/1Fr3aK2/Cub3d/wiki/_new)
 - [get_lines](https://github.com/1Fr3aK2/Cub3d/wiki/get_lines)
+- [get_map](https://github.com/1Fr3aK2/Cub3d/wiki/get_map)
 ---
 
 > ⚡ Tip: To add a new function, create a new page for it (e.g., `new_function_name`) and add a link here.
