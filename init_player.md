@@ -28,7 +28,7 @@ When it encounters one of the direction characters:
 The function then:
 
 1. Sets the player's coordinates (`player.x` and `player.y`) to the center of the corresponding tile (`x + 0.5`, `y + 0.5`).  
-2. Calls [`set_player_direction`]()`(https://github.com/1Fr3aK2/Cub3d/wiki/set_player_direction)` to initialize the player’s direction vector.  
+2. Calls [`set_player_direction`](https://github.com/1Fr3aK2/Cub3d/wiki/set_player_direction)`()` to initialize the player’s direction vector.  
 3. Replaces the map character with `'0'`, marking that cell as walkable ground.  
 4. Exits the loop immediately once the player is initialized.  
 
