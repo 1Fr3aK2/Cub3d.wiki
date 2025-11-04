@@ -61,6 +61,15 @@ This page provides an index of all documented functions. Click on a function to 
   - [init_player](https://github.com/1Fr3aK2/Cub3d/wiki/init_player)
   - [set_player_direction](https://github.com/1Fr3aK2/Cub3d/wiki/set_player_direction)
 
+## 📂 src/player
+
+- 📂 player/move.c
+  - [is_wall](https://github.com/1Fr3aK2/Cub3d/wiki/is_wall)
+  - [move_forward](https://github.com/1Fr3aK2/Cub3d/wiki/move_forward)
+  - [move_backward](https://github.com/1Fr3aK2/Cub3d/wiki/move_backward)
+  - [move_left](https://github.com/1Fr3aK2/Cub3d/wiki/move_left)
+  - [move_right](https://github.com/1Fr3aK2/Cub3d/wiki/move_right)
+
 ## 📂 src/textures
 
 - 📂 set_textures.c
