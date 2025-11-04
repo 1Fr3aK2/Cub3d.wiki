@@ -1,6 +1,6 @@
 # 🗂️ Structures Overview
 
-This section defines constants and structures used throughout the Cub3D project for representing the 2D map, player data, textures, graphics management via MiniLibX (MLX), and overall game state.
+This section defines constants and structures used to represent the 2D map, textures, player information, MLX (MiniLibX) graphics context, and the main game data management system.
 
 ---
 
@@ -8,17 +8,19 @@ This section defines constants and structures used throughout the Cub3D project 
 
 | Constant | Type | Description |
 |----------|------|-------------|
-| `WIN_W` | `int` | The width of the game window in pixels (default: **1024**). |
-| `WIN_H` | `int` | The height of the game window in pixels (default: **768**). |
-| `VALID_CHARS` | `char*` | String containing all valid map characters: walls (`'1'`), empty spaces (`'0'`), player orientations (`'N'`, `'S'`, `'E'`, `'W'`), and spaces. |
+| `WIN_W` | `int` | Default window width (`800`). |
+| `WIN_H` | `int` | Default window height (`600`). |
+| `MOVE_SPEED` | `float` | Player movement speed (`0.1`). |
+| `ROT_SPEED` | `float` | Player rotation speed (`0.05`). |
+| `VALID_CHARS` | `char*` | String containing all valid characters in the map: walls (`'1'`), empty spaces (`'0'`), and player orientations (`'N'`, `'S'`, `'E'`, `'W'`). |
 | `WALL` | `char` | Character representing a wall (`'1'`). |
-| `SPACE` | `char` | Character representing an empty floor tile (`'0'`). |
-| `ORIENTATION` | `char*` | String of all possible player orientations (`"NSEW"`). |
-| `NORTH` | `char` | Character representing the north orientation (`'N'`). |
-| `SOUTH` | `char` | Character representing the south orientation (`'S'`). |
-| `WEST` | `char` | Character representing the west orientation (`'W'`). |
-| `EAST` | `char` | Character representing the east orientation (`'E'`). |
-| `PLAYER` | `char*` | String containing all possible player direction identifiers (`"NSWE"`). |
+| `SPACE` | `char` | Character representing empty space (`'0'`). |
+| `ORIENTATION` | `char*` | String containing all possible player orientations (`"NSEW"`). |
+| `NORTH` | `char` | Character representing north orientation (`'N'`). |
+| `SOUTH` | `char` | Character representing south orientation (`'S'`). |
+| `WEST` | `char` | Character representing west orientation (`'W'`). |
+| `EAST` | `char` | Character representing east orientation (`'E'`). |
+| `PLAYER` | `char*` | String containing all player orientation characters (`"NSWE"`). |
 
 ---
 
@@ -26,101 +28,99 @@ This section defines constants and structures used throughout the Cub3D project 
 
 ### 🗃️ t_file
 
-This structure stores information about an open file used to read the map data.
+Stores file-related information, primarily used to manage file descriptors for map input.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `fd`  | `int` | File descriptor used to read the map or configuration file. |
+| `fd` | `int` | File descriptor used to read the map or configuration files. |
 
 ---
 
 ### 🖼️ t_img
 
-Represents an MLX image object, which can be used as a rendering surface or texture.
+Represents an image resource in the MLX graphics system, including its pointer and dimensions.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `img` | `void*` | Pointer to the MLX image object. |
-| `width` | `int` | Width of the image in pixels. |
-| `height` | `int` | Height of the image in pixels. |
+| `img` | `void*` | Pointer to the MLX image resource. |
+| `width` | `int` | Image width in pixels. |
+| `height` | `int` | Image height in pixels. |
 
 ---
 
-### 🪟 t_mlx
+### 💻 t_mlx
 
-Contains references to the MiniLibX (MLX) environment, including the window and image currently being displayed.
+Encapsulates all MLX (MiniLibX) graphical context elements, such as the MLX instance, window, and main image buffer.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `mlx` | `void*` | Pointer to the MLX instance used for managing the graphical environment. |
-| `win` | `void*` | Pointer to the MLX window object where the game is rendered. |
-| `img` | `t_img` | Embedded image structure used for drawing frames. |
+| `mlx` | `void*` | Pointer to the MLX instance (connection to the X11 display). |
+| `win` | `void*` | Pointer to the main game window. |
+| `img` | `t_img` | Structure containing image data (used for rendering). |
 
 ---
 
 ### 🗺️ t_map
 
-Holds the game’s map data, including textures and the 2D layout representation.
+Represents the game map and its associated texture paths.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `buffer`   | `char**` | Temporary buffer holding raw map lines read from the file. |
-| `map`      | `char**` | The final, validated 2D map representation. |
-| `temp_map` | `char**` | Temporary map used during validation or processing. |
-| `north`    | `char*`  | File path to the north wall texture. |
-| `south`    | `char*`  | File path to the south wall texture. |
-| `west`     | `char*`  | File path to the west wall texture. |
-| `east`     | `char*`  | File path to the east wall texture. |
-| `floor`    | `char*`  | File path to the floor texture. |
-| `ceiling`  | `char*`  | File path to the ceiling texture. |
-| `height`   | `int`    | Number of rows (height) of the map. |
+| `buffer` | `char**` | Temporary buffer storing the raw map lines read from the file. |
+| `map` | `char**` | Final processed map as a 2D array of characters. |
+| `temp_map` | `char**` | Temporary storage used during map validation or conversion. |
+| `north` | `char*` | Path to the north wall texture. |
+| `south` | `char*` | Path to the south wall texture. |
+| `west` | `char*` | Path to the west wall texture. |
+| `east` | `char*` | Path to the east wall texture. |
+| `floor` | `char*` | Path to the floor texture. |
+| `ceiling` | `char*` | Path to the ceiling texture. |
+| `height` | `int` | Number of rows in the map grid. |
 
 ---
 
 ### 🎮 t_player
 
-Stores the player's position, movement direction, and camera plane used for raycasting and rendering.
+Stores the player’s position, movement direction, and camera plane for raycasting and rendering.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `x` | `double` | Player’s horizontal position on the map (center of the tile). |
-| `y` | `double` | Player’s vertical position on the map (center of the tile). |
-| `dir_x` | `double` | X component of the direction vector (indicates where the player is facing). |
-| `dir_y` | `double` | Y component of the direction vector. |
-| `plane_x` | `double` | X component of the camera plane, defining the player’s field of view. |
-| `plane_y` | `double` | Y component of the camera plane, defining the player’s field of view. |
+| `x` | `float` | Player’s horizontal position in the map (centered in the tile). |
+| `y` | `float` | Player’s vertical position in the map (centered in the tile). |
+| `dir_x` | `float` | X component of the direction vector indicating where the player is facing. |
+| `dir_y` | `float` | Y component of the direction vector indicating where the player is facing. |
+| `plane_x` | `float` | X component of the camera plane vector, defining the field of view. |
+| `plane_y` | `float` | Y component of the camera plane vector, defining the field of view. |
 
-This structure is essential for handling player movement, orientation, and rendering the 3D scene using raycasting.
+The direction vector (`dir_x`, `dir_y`) determines the player's facing direction, while the plane vector (`plane_x`, `plane_y`) defines the camera projection used for rendering.
 
 ---
 
 ### 🧱 t_data
 
-Main structure that aggregates all game components (MLX system, player, map, and file management) into a single container.
+The main structure that aggregates all core game data — including MLX context, player, map, and file information — for centralized management.
 
 | Field | Type | Description |
 |-------|------|-------------|
 | `img` | `t_img` | Image buffer used for rendering. |
-| `mlx` | `t_mlx` | MLX environment containing the window and image data. |
-| `player` | `t_player` | Player data including position and direction. |
-| `map` | `t_map` | Map data including layout and texture paths. |
-| `file` | `t_file` | File structure used for managing the map file descriptor. |
+| `mlx` | `t_mlx` | MLX structure managing the window and display connection. |
+| `player` | `t_player` | Player structure containing position and direction data. |
+| `map` | `t_map` | Map structure holding layout and texture information. |
+| `file` | `t_file` | File structure managing the map file descriptor. |
 
-This structure simplifies memory management and function calls by centralizing all essential subsystems into one unified structure.
+This structure simplifies function calls by grouping all major components (graphics, player, map, and file) into a single entity.
 
 ---
 
 ## 📖 Description
 
-These constants and structures form the backbone of the **Cub3D engine**, handling input data, rendering, and game logic:
+These constants and structures form the foundation of the 2D rendering engine:
 
-- `VALID_CHARS` defines which characters are accepted in map files.  
-- `t_file` manages file descriptors for reading configuration and map files.  
-- `t_img`, `t_mlx`, and `t_data` handle all **MiniLibX** graphics operations.  
-- `t_map` stores both raw and processed map data along with texture paths.  
-- `t_player` defines the player’s position, direction, and camera plane for rendering 3D perspectives.  
-
-Together, these structures enable efficient management of the game's world, player state, and graphical output.
+- 🧱 `t_map` defines the layout, textures, and structure of the world.  
+- 🎮 `t_player` defines the player’s position, direction, and camera projection for raycasting.  
+- 💻 `t_mlx` manages the MLX connection, window, and image buffer for rendering.  
+- 🗃️ `t_file` handles file operations for loading map data.  
+- 🧩 `t_data` unifies all subsystems into a single, centralized structure for efficient access and management.
 
 ---
 
@@ -128,10 +128,11 @@ Together, these structures enable efficient management of the game's world, play
 
 ```c
 t_file file;
-file.fd = open("maps/map.cub", O_RDONLY);
+file.fd = open("map.cub", O_RDONLY);
 
 t_map map = {0};
 map.north = map.south = map.west = map.east = NULL;
+map.floor = map.ceiling = NULL;
 
 t_player player = {0};
 player.x = 5.5;
@@ -151,4 +152,5 @@ data.map = map;
 data.player = player;
 data.mlx = mlx;
 
+printf("Window size: %dx%d\n", WIN_W, WIN_H);
 printf("Player position: (%.2f, %.2f)\n", data.player.x, data.player.y);
