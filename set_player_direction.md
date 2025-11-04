@@ -6,7 +6,7 @@ Sets the player's viewing direction and camera plane based on the starting direc
 
 | Parameter | Type | Description |
 |------------|------|-------------|
-| `p` | `t_player*` | Pointer to the player structure to be updated. |
+| `player` | `t_player*` | Pointer to the player structure to be updated. |
 | `dir` | `char` | The direction character representing the player's facing direction (`'N'`, `'S'`, `'E'`, or `'W'`). |
 
 ## 🔁 Returns
