@@ -2,23 +2,23 @@
 
 Moves the player backward based on their current direction and position, while checking for wall collisions.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description |
 |------------|----------|-------------|
 | `data`     | `t_data*` | Pointer to the main game data structure containing the player and map information. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description |
 |---------------|-------------|
 | `void` | This function does not return a value. |
 
-## Description
+## 📖 Description
 
 The `move_backward` function updates the player's position to move them backward relative to their current direction. The movement is based on the player's direction vectors (`dir_x`, `dir_y`) and the constant `MOVE_SPEED`.
 
-Before updating the position, the function checks for collisions using the `is_wall` function to ensure the player does not move into walls.
+Before updating the position, the function checks for collisions using the [`is_wall`](https://github.com/1Fr3aK2/Cub3d/wiki/is_wall) function to ensure the player does not move into walls.
 
 ### Function logic:
 1. Calculates tentative new coordinates (`new_x`, `new_y`) by moving the player backward along their direction vector.
@@ -27,7 +27,7 @@ Before updating the position, the function checks for collisions using the `is_w
 
 If `data` is `NULL`, the function returns immediately without performing any operations.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 t_data data;
