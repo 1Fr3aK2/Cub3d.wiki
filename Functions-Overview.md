@@ -14,7 +14,12 @@ This page provides an index of all documented functions. Click on a function to 
 ## 📂 src/init
 
 - 📂 init.c
-  - [init_struct](https://github.com/1Fr3aK2/Cub3d/wiki/_new)
+  - [init_struct](https://github.com/1Fr3aK2/Cub3d/wiki/init_struct)
+
+## 📂 src/mlx
+   
+- 📂 init_mlx.c
+     - [init_mlx](https://github.com/1Fr3aK2/Cub3d/wiki/init_mlx)
 
 ## 📂 src/parsing
 
