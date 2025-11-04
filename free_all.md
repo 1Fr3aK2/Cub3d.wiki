@@ -20,7 +20,8 @@ The `free_all` function performs the following steps:
 
 1. Checks if the `data` pointer is not `NULL`. If it is `NULL`, the function returns immediately.  
 2. Calls [`free_map`](https://github.com/1Fr3aK2/Cub3d/wiki/free_map)`(&data->map)` to release memory allocated for the map structure.  
-3. Calls [`free_file`](https://github.com/1Fr3aK2/Cub3d/wiki/free_file)`(&data->file)` to release memory allocated for the file contents.  
+3. Calls [`free_file`](https://github.com/1Fr3aK2/Cub3d/wiki/free_file)`(&data->file)` to release memory allocated for the file contents.
+4. Calls [`free_mlx`](https://github.com/1Fr3aK2/Cub3d/wiki/free_mlx)`(&data->mlx)` to free MLX (graphics) resources such as windows and images.    
 
 This function centralizes cleanup of memory associated with the main data structure, preventing memory leaks and ensuring safe program termination.
 
