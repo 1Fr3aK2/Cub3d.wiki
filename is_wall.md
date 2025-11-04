@@ -2,7 +2,7 @@
 
 Checks whether a given position in the map corresponds to a wall.
 
-## Parameters
+## ⚙️ Parameters
 
 | Parameter | Type     | Description                                                   |
 |------------|----------|---------------------------------------------------------------|
@@ -10,13 +10,13 @@ Checks whether a given position in the map corresponds to a wall.
 | `y`        | `float`  | The vertical coordinate (row index) to check in the map.      |
 | `x`        | `float`  | The horizontal coordinate (column index) to check in the map. |
 
-## Returns
+## 🔁 Returns
 
 | Return value | Description                                                                 |
 |---------------|-----------------------------------------------------------------------------|
 | `bool`        | Returns `true` if the specified position corresponds to a wall, otherwise `false`. |
 
-## Description
+## 📖 Description
 
 The `is_wall` function determines whether the given `(x, y)` position in the map represents a wall.  
 It first verifies that the map pointer is valid and that the provided coordinates are within the bounds of the map.  
@@ -28,7 +28,7 @@ If the position is outside the map or invalid, the function returns `false`.
 
 This function is typically used for collision detection or determining whether the player or an object is hitting a wall during movement or raycasting.
 
-## Example Usage
+## 💡 Example Usage
 
 ```c
 float x = 5.2f;
