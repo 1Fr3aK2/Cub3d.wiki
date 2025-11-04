@@ -22,7 +22,7 @@ Welcome to the project documentation. This wiki contains detailed information ab
 ## 📌 Notes
 
 - All pages are linked in a modular way so you can navigate easily.
-- Memory management and error handling are centralized through utility functions like `free_all` and `exit_error`.
+- Memory management and error handling are centralized through utility functions like [`free_all`](https://github.com/1Fr3aK2/Cub3d/wiki/free_all)  and [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
 - Textures and map validation are separate concerns to maintain clear structure.
 
 ---
