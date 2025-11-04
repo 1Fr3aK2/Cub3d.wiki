@@ -83,12 +83,12 @@ Stores the player's position, movement direction, and camera plane used for rayc
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `x` | `float` | Player’s horizontal position on the map (center of the tile). |
-| `y` | `float` | Player’s vertical position on the map (center of the tile). |
-| `dir_x` | `float` | X component of the direction vector (indicates where the player is facing). |
-| `dir_y` | `float` | Y component of the direction vector. |
-| `plane_x` | `float` | X component of the camera plane, defining the player’s field of view. |
-| `plane_y` | `float` | Y component of the camera plane, defining the player’s field of view. |
+| `x` | `double` | Player’s horizontal position on the map (center of the tile). |
+| `y` | `double` | Player’s vertical position on the map (center of the tile). |
+| `dir_x` | `double` | X component of the direction vector (indicates where the player is facing). |
+| `dir_y` | `double` | Y component of the direction vector. |
+| `plane_x` | `double` | X component of the camera plane, defining the player’s field of view. |
+| `plane_y` | `double` | Y component of the camera plane, defining the player’s field of view. |
 
 This structure is essential for handling player movement, orientation, and rendering the 3D scene using raycasting.
 
