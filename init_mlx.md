@@ -39,8 +39,8 @@ It performs several initialization steps required for setting up the game window
 
 5. **Set up event hooks:**  
    Registers event handlers using `mlx_hook()`:
-   - `KeyPress`: Calls `handle_keypress()` when a key is pressed.
-   - `DestroyNotify`: Calls `press_x()` when the user closes the window.
+   - `KeyPress`: Calls [`handle_keypress`](https://github.com/1Fr3aK2/Cub3d/wiki/handle_keypress)`()` when a key is pressed.
+   - `DestroyNotify`: Calls [`press_x`](https://github.com/1Fr3aK2/Cub3d/wiki/press_x)`()` when the user closes the window.
 
 These hooks ensure proper input handling and allow the program to respond to window-close events safely.
 
