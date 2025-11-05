@@ -92,6 +92,7 @@ This page provides an index of all documented functions. Click on a function to 
   - [free_map](https://github.com/1Fr3aK2/Cub3d/wiki/free_map)
   - [free_file](https://github.com/1Fr3aK2/Cub3d/wiki/free_file)
   - [free_mlx](https://github.com/1Fr3aK2/Cub3d/wiki/free_mlx)
+  - [ft_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/ft_rgb)
 
 ---
 
