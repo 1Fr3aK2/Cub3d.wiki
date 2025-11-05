@@ -25,4 +25,6 @@ The `close_fds` function iterates through all possible file descriptors from 3 u
 
 ```c
 // Close all non-standard file descriptors before executing a child process
-close_fds(0);
+int fd = open("example.txt", O_RDONLY);
+
+close_fds(fd);
