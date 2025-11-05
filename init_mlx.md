@@ -1,7 +1,7 @@
 # 📝 init_mlx
 
 Initializes the MiniLibX (MLX) graphics system for the game.  
-This function sets up the connection with MLX, creates the game window, and initializes an image buffer for rendering.
+This function sets up the connection with MLX, creates the game window, initializes an image buffer for rendering, and sets up essential event hooks.
 
 ## ⚙️ Parameters
 
@@ -17,20 +17,42 @@ This function sets up the connection with MLX, creates the game window, and init
 
 ## 📖 Description
 
-The `init_mlx` function prepares the graphical environment using the MiniLibX library.  
-It performs the following steps in order:
+The `init_mlx` function prepares the graphical environment using the MiniLibX (MLX) library.  
+It performs several initialization steps required for setting up the game window and rendering system.
 
-1. Verifies that the `data` pointer is not `NULL`.  
-2. Initializes the connection with MLX using `mlx_init()`.  
-3. Creates a new window with predefined dimensions (`WIN_W`, `WIN_H`) and the title `"Cub3d"`.  
-4. Creates a new image buffer where all rendering will be drawn before being displayed in the window.  
-5. If any of these steps fail, it calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`()` to safely terminate the program and display an appropriate error message.
+### Initialization Steps
+
+1. **Validate the input pointer:**  
+   Ensures that the `data` pointer is not `NULL`. If it is, the function returns immediately.
+
+2. **Initialize MLX connection:**  
+   Calls `mlx_init()` to establish a connection with the X server or graphics subsystem.  
+   If this fails, the function calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "Error creating the connection with mlx")`.
+
+3. **Create the game window:**  
+   Uses `mlx_new_window()` to create a new window with predefined dimensions (`WIN_W`, `WIN_H`) and the title `"Cub3d"`.  
+   If the window cannot be created, the program exits with an appropriate error message.
+
+4. **Create an image buffer:**  
+   Calls `mlx_new_image()` to allocate a new image that serves as the main rendering buffer.  
+   If the image creation fails, the program exits via [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error).
+
+5. **Set up event hooks:**  
+   Registers event handlers using `mlx_hook()`:
+   - `KeyPress`: Calls `handle_keypress()` when a key is pressed.
+   - `DestroyNotify`: Calls `press_x()` when the user closes the window.
+
+These hooks ensure proper input handling and allow the program to respond to window-close events safely.
 
 ## ⚠️ Error Handling
 
-- If the MLX connection fails, the program exits with the message: `"Error creating the connection with mlx"`.
-- If the window creation fails, it exits with: `"Error creating the window with mlx"`.
-- If the image creation fails, it exits with: `"Error creating the image with mlx"`.
+| Error Condition | Behavior |
+|-----------------|-----------|
+| MLX connection fails | Calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "Error creating the connection with mlx")` |
+| Window creation fails | Calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "Error creating the window with mlx")` |
+| Image creation fails | Calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "Error creating the image with mlx")` |
+
+All errors are handled immediately to prevent undefined behavior or memory leaks.
 
 ## 💡 Example Usage
 
@@ -39,4 +61,8 @@ t_data data;
 
 init_mlx(&data);
 
-// At this point, data.mlx.mlx, data.mlx.win, and data.mlx.img.img are ready to use.
+// After this call, the following are properly initialized:
+// - data.mlx.mlx: MLX connection
+// - data.mlx.win: Game window
+// - data.mlx.img.img: Image buffer for rendering
+// Event hooks are also active for key input and window closing.
