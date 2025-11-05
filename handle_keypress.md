@@ -22,9 +22,9 @@ It is typically registered as a keyboard event handler in the game loop.
 
 - If `key == XK_w`: moves the player **forward** by calling [`move_forward`](https://github.com/1Fr3aK2/Cub3d/wiki/move_forward)`(data)`.  
 - If `key == XK_s`: moves the player **backward** by calling [`move_backward`](https://github.com/1Fr3aK2/Cub3d/wiki/move_backward)`(data)`.  
-- If `key == XK_a`: moves the player **left** by calling [`move_left`]((https://github.com/1Fr3aK2/Cub3d/wiki/move_left)`(data)`.  
-- If `key == XK_d`: moves the player **right** by calling [`move_right`]((https://github.com/1Fr3aK2/Cub3d/wiki/move_right)`(data)`.  
-- If `key == XK_Escape`: calls [`exit_error`]((https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "GAME OVER!\n")` to terminate the game safely.  
+- If `key == XK_a`: moves the player **left** by calling [`move_left`](https://github.com/1Fr3aK2/Cub3d/wiki/move_left)`(data)`.  
+- If `key == XK_d`: moves the player **right** by calling [`move_right`](https://github.com/1Fr3aK2/Cub3d/wiki/move_right)`(data)`.  
+- If `key == XK_Escape`: calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "GAME OVER!\n")` to terminate the game safely.  
 
 If the `data` pointer is `NULL`, the function immediately returns `0` without performing any action.
 
