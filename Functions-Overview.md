@@ -11,6 +11,12 @@ This page provides an index of all documented functions. Click on a function to 
   - [free_all](https://github.com/1Fr3aK2/Cub3d/wiki/free_all)
   - [close_fds](https://github.com/1Fr3aK2/Cub3d/wiki/close_fds)
 
+## 📂 src/hooks
+
+- 📂 hooks.c
+  - [handle_keypress](https://github.com/1Fr3aK2/Cub3d/wiki/handle_keypress)
+  - [press_x](https://github.com/1Fr3aK2/Cub3d/wiki/press_x)
+
 ## 📂 src/init
 
 - 📂 init.c
