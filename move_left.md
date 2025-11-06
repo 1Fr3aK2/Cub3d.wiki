@@ -23,7 +23,7 @@ It calculates the potential new `x` and `y` coordinates using the direction vect
 1. Checks if the `data` pointer is valid.  
 2. Computes the new tentative position by moving perpendicular to the player’s facing direction.  
    - The X coordinate decreases by `dir_x * MOVE_SPEED`.
-   - The Y coordinate increases by `dir_x * MOVE_SPEED`.  
+   - The Y coordinate increases by `dir_y * MOVE_SPEED`.  
 3. Calls [`is_wall`](https://github.com/1Fr3aK2/Cub3d/wiki/is_wall)`()` to verify if the new positions are walkable.
 4. Updates the player's position (`x` and/or `y`) only if the new position does not collide with a wall.
 
