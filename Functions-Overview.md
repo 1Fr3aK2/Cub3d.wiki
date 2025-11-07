@@ -86,7 +86,7 @@ This page provides an index of all documented functions. Click on a function to 
 
 - 📂 utils.c
   - [ft_isnumber](https://github.com/1Fr3aK2/Cub3d/wiki/ft_isnumber)
-  - [free_arr](https://github.com/1Fr3aK2/Cub3d/wiki/_new)          
+  - [free_arr](https://github.com/1Fr3aK2/Cub3d/wiki/free_arr)          
   - [ft_stralen](https://github.com/1Fr3aK2/Cub3d/wiki/ft_stralen)
   - [replace_all_tabs](https://github.com/1Fr3aK2/Cub3d/wiki/replace_tabs)
   - [free_map](https://github.com/1Fr3aK2/Cub3d/wiki/free_map)
