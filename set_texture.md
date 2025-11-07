@@ -27,7 +27,7 @@ The `set_texture` function parses a given line of text to identify a key-value p
 
 ```c
 t_map map = {0}; // Initialize a map structure
-char *line = "NO path_to_north_texture.png"; // Input line with the key and texture path
+char *line = "NO path/to/north/texture.png"; // Input line with the key and texture path
 
 if (set_texture(line, &map)) {
     printf("Texture set successfully!\n");
