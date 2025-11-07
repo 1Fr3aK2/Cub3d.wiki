@@ -34,5 +34,5 @@ t_data data;
 // Some code that detects a fatal error
 if (!map_valid)
 {
-    exit_error(&data, "Invalid map file.\n");
+    exit_error(&data, "Invalid map file.");
 }
