@@ -21,7 +21,7 @@ It serves as an event handler that ensures the program terminates properly by ca
 
 Internally, it performs the following steps:
 
-1. Calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "GAME OVER!\n");` to print a message and free all allocated resources.  
+1. Calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "GAME OVER!");` to print a message and free all allocated resources.  
 2. Terminates the program gracefully.  
 3. Returns `0` as a formality, even though the program exits before this return is reached.
 
