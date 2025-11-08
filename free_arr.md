@@ -7,7 +7,7 @@ This function frees all the memory allocated for a 2D array of strings, includin
 | Parameter | Type     | Description                                                      |
 |-----------|----------|------------------------------------------------------------------|
 | `arr`     | `char**` | A pointer to the array of strings (array of char pointers).       |
-| `height`  | `int`    | The number of rows in the array (i.e., the number of strings).    |
+
 
 ## 🔁 Returns
 
@@ -31,6 +31,6 @@ The `free_arr` function is used to release the memory occupied by a 2D array of 
 char *arr[] = {"Hello", "world", "42", NULL}; // Example array of strings
 int height = 3; // Number of strings
 
-free_arr(arr, height); // Frees the memory occupied by the array and strings
+free_arr(arr); // Frees the memory occupied by the array and strings
 
 // After calling free_arr, arr and each element of arr are set to NULL
