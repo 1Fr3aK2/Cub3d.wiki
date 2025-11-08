@@ -1,37 +1,36 @@
 # 📝 move_left
 
-Moves the player to the left relative to their current facing direction, updating their position on the map if no walls block the movement.
+Moves the player to the left relative to the direction they are currently facing, based on their directional vector and movement speed.
 
 ## ⚙️ Parameters
 
-| Parameter | Type     | Description |
-|------------|----------|-------------|
-| `data` | `t_data*` | Pointer to the main game data structure containing the player and map information. |
+| Parameter | Type     | Description                                                        |
+|-----------|----------|--------------------------------------------------------------------|
+| `data`    | `t_data*`| Pointer to the main game data structure containing the player and map information. |
 
 ## 🔁 Returns
 
 | Return value | Description |
-|---------------|-------------|
-| `void` | This function does not return a value. |
+|--------------|-------------|
+| `void`       | This function does not return a value. |
 
 ## 📖 Description
 
-The `move_left` function handles player movement to the left based on the player's current direction vector.  
-It calculates the potential new `x` and `y` coordinates using the direction vector and a predefined movement speed (`MOVE_SPEED`), ensuring the player only moves if the destination position is not a wall.
+The `move_left` function updates the player's position to move them sideways to the left relative to the direction they are facing. It calculates new potential coordinates based on the player's direction vector (`dir_x`, `dir_y`) and a constant movement speed (`MOVE_SPEED`).
 
-### Function behavior:
-1. Checks if the `data` pointer is valid.  
-2. Computes the new tentative position by moving perpendicular to the player’s facing direction.  
-   - The X coordinate decreases by `dir_x * MOVE_SPEED`.
-   - The Y coordinate increases by `dir_y * MOVE_SPEED`.  
-3. Calls [`is_wall`](https://github.com/1Fr3aK2/Cub3d/wiki/is_wall)`()` to verify if the new positions are walkable.
-4. Updates the player's position (`x` and/or `y`) only if the new position does not collide with a wall.
+Before updating the player's position, the function checks for collisions using the [`is_wall`](https://github.com/1Fr3aK2/Cub3d/wiki/is_wall) function to ensure that the new position does not intersect a wall.  
+If there is no wall in the intended direction of movement, the player’s `x` and `y` coordinates are updated accordingly.
 
-This function ensures smooth side-step movement (strafe left) for the player, maintaining collision safety.
+- The function first ensures that the `data` pointer is valid.
+- The new potential position is calculated as:
+  - `new_x = player.x + player.dir_x * MOVE_SPEED`
+  - `new_y = player.y + player.dir_y * MOVE_SPEED`
+- Each axis (`x` and `y`) is checked independently to allow smooth sliding along walls.
 
 ## 💡 Example Usage
 
 ```c
-// Example: moving the player to the left during gameplay
-if (key_pressed(KEY_A))
-    move_left(&data);
+t_data data; // Game data structure containing the map and player info
+// Assume data.player.dir_x and data.player.dir_y are set to the direction the player is facing
+
+move_left(&data); // Moves the player to the left if no wall is blocking
