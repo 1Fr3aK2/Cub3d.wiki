@@ -12,7 +12,7 @@ This function calculates the length of a 2D array of strings (array of char poin
 
 | Return value | Description                                                |
 |--------------|------------------------------------------------------------|
-| `int`        | The number of strings in the array (not counting the null pointer at the end). |
+| `size_t`        | The number of strings in the array (not counting the null pointer at the end). |
 
 ## 📖 Description
 
