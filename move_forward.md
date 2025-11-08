@@ -23,8 +23,8 @@ If there is no wall in the intended direction of movement, the player’s `x` an
 
 - The function first ensures that the `data` pointer is valid.
 - The new potential position is calculated as:
-  - `new_x = player.x + player.dir_x * MOVE_SPEED`
-  - `new_y = player.y + player.dir_y * MOVE_SPEED`
+  - `new_x = data->player.x + data->player.dir_x * MOVE_SPEED`
+  - `new_y = data->player.y + data->player.dir_y * MOVE_SPEED`
 - Each axis (`x` and `y`) is checked independently to allow smooth sliding along walls.
 
 ## 💡 Example Usage
