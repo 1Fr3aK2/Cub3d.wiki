@@ -17,23 +17,22 @@ The function searches the map for the player's starting point, defined by one of
 
 ## 📖 Description
 
-The `init_player` function iterates through the 2D array `data->map.map` to locate the player’s initial position and orientation.  
+The `init_player` function scans the 2D array `data->map.map` to locate the player’s initial spawn point and facing direction.
 
-When it encounters one of the direction characters:
+When it finds a directional character:
 - `'N'` → Player faces north  
 - `'S'` → Player faces south  
 - `'E'` → Player faces east  
 - `'W'` → Player faces west  
 
-The function then:
+The function performs the following steps:
 
-1. Sets the player's coordinates (`player.x` and `player.y`) to the center of the corresponding tile (`x + 0.5`, `y + 0.5`).  
-2. Calls [`set_player_direction`](https://github.com/1Fr3aK2/Cub3d/wiki/set_player_direction)`()` to initialize the player’s direction vector.  
-3. Replaces the map character with `'0'`, marking that cell as walkable ground.  
-4. Exits the loop immediately once the player is initialized.  
+1. Sets the player's position coordinates (`player.x` and `player.y`) to the center of the map tile by adding `0.5` to both the `x` and `y` indices.  
+2. Calls `set_player_direction(&data->player, dir)` to configure the player's facing direction vector.  
+3. Replaces the direction character on the map with `'0'`, marking that position as walkable ground.  
+4. Immediately exits after initializing the player to prevent multiple spawns.  
 
-If the function finishes scanning the entire map without finding a starting position, it prints an error message —  
-`"ERROR:\nplayer not found in map"` — to standard error and terminates the program using `exit(1)`.
+If no player character (`'N'`, `'S'`, `'E'`, `'W'`) is found in the map, the function terminates the program by calling [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "ERROR:\nplayer not found in map")`.
 
 ## 💡 Example Usage
 
