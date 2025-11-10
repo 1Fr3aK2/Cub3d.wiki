@@ -76,7 +76,8 @@ Represents the game map and its associated texture paths.
 | `floor` | `char*` | Path to the floor texture. |
 | `ceiling` | `char*` | Path to the ceiling texture. |
 | `height` | `int` | Number of rows in the map grid. |
-
+| `rgb_ceiling` | `t_rgb` | Rgb color of the ceiling. |
+| `rgb_floor` | `t_rgb` | Rgb color of the floor. |
 ---
 
 ### 🎮 t_player
