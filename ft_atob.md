@@ -20,7 +20,7 @@ The `ft_atob` function takes a string and converts it into a 8-bit integer numbe
 
 This produces a memory value compact enough as to not demand a huge size of memory.
 
-The function checks if the length of the number is bigger than 3, and if the number is bigger than ``255``, and if so it will return 0.
+The function checks if the length of the number is bigger than 3, and if so it will return 0.
 
 ## 💡 Example Usage
 
