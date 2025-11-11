@@ -8,7 +8,6 @@ This page provides an index of all documented functions. Click on a function to 
 
 - 📂 errors.c
   - [exit_error](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)
-  - [free_all](https://github.com/1Fr3aK2/Cub3d/wiki/free_all)
 
 ## 📂 src/hooks
 
@@ -97,6 +96,7 @@ This page provides an index of all documented functions. Click on a function to 
   - [free_map](https://github.com/1Fr3aK2/Cub3d/wiki/free_map)
   - [free_file](https://github.com/1Fr3aK2/Cub3d/wiki/free_file)
   - [free_mlx](https://github.com/1Fr3aK2/Cub3d/wiki/free_mlx)
+  - [free_all](https://github.com/1Fr3aK2/Cub3d/wiki/free_all)
 
 ---
 
