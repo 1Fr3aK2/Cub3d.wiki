@@ -16,7 +16,7 @@ This function frees all dynamically allocated memory associated with a `t_map` s
 
 ## 📖 Description
 
-The `free_map` function safely frees all memory associated with a `t_map` structure. It handles 2D arrays (`map`, `buffer`, `temp_map`) using the [`free_arr`](https://github.com/1Fr3aK2/Cub3d/wiki/free_arr) function and frees individual texture strings (`north`, `south`, `east`, `west`, `floor`, `ceiling`) using `free`. After freeing each component, it sets the corresponding pointer to `NULL` to avoid dangling pointers.
+The `free_map` function safely frees all memory associated with a `t_map` structure. It handles 2D arrays (`map`, `buffer`, `temp_map`) using the [`free_arr`](https://github.com/1Fr3aK2/Cub3d/wiki/free_arr) function and frees individual texture strings (`north`, `south`, `east`, `west`) using `free`. After freeing each component, it sets the corresponding pointer to `NULL` to avoid dangling pointers.
 
 - Checks if the `map` pointer is `NULL` before performing any operations.
 - Frees each 2D array using [`free_arr`](https://github.com/1Fr3aK2/Cub3d/wiki/free_arr).
