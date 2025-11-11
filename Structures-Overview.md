@@ -21,7 +21,7 @@ This section defines constants and structures used to represent the 2D map, text
 | `WEST` | `char` | Character representing west orientation (`'W'`). |
 | `EAST` | `char` | Character representing east orientation (`'E'`). |
 | `PLAYER` | `char*` | String containing all player orientation characters (`"NSWE"`). |
-
+| `PI` | `float` | Value of Pi (`'3.1415926535'`). |
 ---
 
 ## 🧩 Structures
@@ -73,8 +73,6 @@ Represents the game map and its associated texture paths.
 | `south` | `char*` | Path to the south wall texture. |
 | `west` | `char*` | Path to the west wall texture. |
 | `east` | `char*` | Path to the east wall texture. |
-| `floor` | `char*` | Path to the floor texture. |
-| `ceiling` | `char*` | Path to the ceiling texture. |
 | `height` | `int` | Number of rows in the map grid. |
 | `rgb_ceiling` | `t_rgb` | Rgb color of the ceiling. |
 | `rgb_floor` | `t_rgb` | Rgb color of the floor. |
