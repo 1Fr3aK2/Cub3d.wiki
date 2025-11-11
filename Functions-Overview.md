@@ -48,6 +48,7 @@ This page provides an index of all documented functions. Click on a function to 
     - [check_textures](https://github.com/1Fr3aK2/Cub3d/wiki/check_textures)
     - [check_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/check_rgb)
     - [check_range](https://github.com/1Fr3aK2/Cub3d/wiki/check_range)
+    - [is_player_char](https://github.com/1Fr3aK2/Cub3d/wiki/is_player_char)
 
 - 📂 map/get_map
   - 📂 get_map.c
