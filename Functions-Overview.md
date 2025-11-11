@@ -9,7 +9,6 @@ This page provides an index of all documented functions. Click on a function to 
 - 📂 errors.c
   - [exit_error](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)
   - [free_all](https://github.com/1Fr3aK2/Cub3d/wiki/free_all)
-  - [close_fds](https://github.com/1Fr3aK2/Cub3d/wiki/close_fds)
 
 ## 📂 src/hooks
 
@@ -86,15 +85,18 @@ This page provides an index of all documented functions. Click on a function to 
 ## 📂 src/utils
 
 - 📂 utils.c
-  - [ft_isnumber](https://github.com/1Fr3aK2/Cub3d/wiki/ft_isnumber)
-  - [free_arr](https://github.com/1Fr3aK2/Cub3d/wiki/free_arr)          
+  - [close_fds](https://github.com/1Fr3aK2/Cub3d/wiki/close_fds)
+  - [ft_isnumber](https://github.com/1Fr3aK2/Cub3d/wiki/ft_isnumber)       
   - [ft_stralen](https://github.com/1Fr3aK2/Cub3d/wiki/ft_stralen)
   - [replace_all_tabs](https://github.com/1Fr3aK2/Cub3d/wiki/replace_tabs)
+  - [ft_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/ft_rgb)
+  - [ft_atob](https://github.com/1Fr3aK2/Cub3d/wiki/ft_atob)
+
+- 📂 frees.c
+  - [free_arr](https://github.com/1Fr3aK2/Cub3d/wiki/free_arr)
   - [free_map](https://github.com/1Fr3aK2/Cub3d/wiki/free_map)
   - [free_file](https://github.com/1Fr3aK2/Cub3d/wiki/free_file)
   - [free_mlx](https://github.com/1Fr3aK2/Cub3d/wiki/free_mlx)
-  - [ft_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/ft_rgb)
-  - [ft_atob](https://github.com/1Fr3aK2/Cub3d/wiki/ft_atob)
 
 ---
 
