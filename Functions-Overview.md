@@ -35,10 +35,7 @@ This page provides an index of all documented functions. Click on a function to 
     - [is_valid](https://github.com/1Fr3aK2/Cub3d/wiki/is_valid)
     - [check_surroundings](https://github.com/1Fr3aK2/Cub3d/wiki/check_surroundings)
     - [flood_fill_map](https://github.com/1Fr3aK2/Cub3d/wiki/flood_fill_map)
-    - [check_textures](https://github.com/1Fr3aK2/Cub3d/wiki/check_textures)
     - [verify_texture](https://github.com/1Fr3aK2/Cub3d/wiki/verify_texture)
-    - [check_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/check_rgb)
-    - [check_range](https://github.com/1Fr3aK2/Cub3d/wiki/check_range)
 
   - 📂 check_map.c
     - [check_map](https://github.com/1Fr3aK2/Cub3d/wiki/check_map)
@@ -46,6 +43,11 @@ This page provides an index of all documented functions. Click on a function to 
     - [check_player](https://github.com/1Fr3aK2/Cub3d/wiki/check_player)
     - [alloc_temp_map](https://github.com/1Fr3aK2/Cub3d/wiki/alloc_temp_map)
     - [set_bool](https://github.com/1Fr3aK2/Cub3d/wiki/set_bool)
+
+  - 📂 checks_utils.c
+    - [check_textures](https://github.com/1Fr3aK2/Cub3d/wiki/check_textures)
+    - [check_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/check_rgb)
+    - [check_range](https://github.com/1Fr3aK2/Cub3d/wiki/check_range)
 
 - 📂 map/get_map
   - 📂 get_map.c
