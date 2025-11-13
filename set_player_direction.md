@@ -1,38 +1,49 @@
 # 📝 set_player_direction
 
-Sets the player's viewing direction and camera plane based on the starting direction character ('N', 'S', 'E', or 'W').
+Sets the player's facing direction and corresponding camera plane based on the given starting direction character (`'N'`, `'S'`, `'E'`, or `'W'`).
 
 ## ⚙️ Parameters
 
 | Parameter | Type | Description |
 |------------|------|-------------|
-| `player` | `t_player*` | Pointer to the player structure to be updated. |
-| `dir` | `char` | The direction character representing the player's facing direction (`'N'`, `'S'`, `'E'`, or `'W'`). |
+| `player` | `t_player*` | Pointer to the player structure whose direction will be initialized. |
+| `dir` | `char` | Character representing the player's starting direction (`'N'`, `'S'`, `'E'`, or `'W'`). |
 
 ## 🔁 Returns
 
 | Return value | Description |
 |---------------|-------------|
-| `void` | This function does not return a value; it directly updates the player’s direction and plane vectors. |
+| `void` | This function does not return a value; it updates the player's direction and camera plane internally. |
 
 ## 📖 Description
 
-The `set_player_direction` function configures the player's **direction vector** (`dir_x`, `dir_y`) and the **camera plane vector** (`plane_x`, `plane_y`) according to the starting direction provided in the map.
+The `set_player_direction` function determines the player's initial **view direction** and **camera plane orientation** depending on the given direction character.  
+It calls the helper function [`set_directions`](https://github.com/1Fr3aK2/Cub3d/wiki/set_directions)`()` with parameters that define the player's direction vector (`dir_x`, `dir_y`) and the camera plane (`plane_x`, `plane_y`).
 
-These vectors define both the direction the player is facing and the camera's projection plane, which is essential for rendering the 3D scene in a raycasting engine.
+The orientation is set as follows:
 
-- `'N'` → Facing north (up)  
-- `'S'` → Facing south (down)  
-- `'E'` → Facing east (right)  
-- `'W'` → Facing west (left)  
+- `'N'` → Player faces **north** (upwards).  
+  - Direction: `(0, -1)`  
+  - Plane: `(0.66, 0)`  
+- `'S'` → Player faces **south** (downwards).  
+  - Direction: `(0, 1)`  
+  - Plane: `(-0.66, 0)`  
+- `'E'` → Player faces **east** (right).  
+  - Direction: `(1, 0)`  
+  - Plane: `(0, 0)`  
+- `'W'` → Player faces **west** (left).  
+  - Direction: `(-1, 0)`  
+  - Plane: `(0, 0)`  
 
-Each direction sets both the direction and camera plane vectors appropriately to match the correct orientation in the game world.
+This setup is essential for raycasting-based rendering, as it defines how the world is projected onto the screen from the player's perspective.
 
 ## 💡 Example Usage
 
 ```c
 t_player player;
-set_player_direction(&player, 'E'); // Sets the player to face East
 
-printf("dir_x: %.2f, dir_y: %.2f\n", player.dir_x, player.dir_y);
-printf("plane_x: %.2f, plane_y: %.2f\n", player.plane_x, player.plane_y);
+// Set player facing north
+set_player_direction(&player, 'N');
+
+printf("Player Direction: (%.2f, %.2f)\n", player.dir_x, player.dir_y);
+printf("Camera Plane: (%.2f, %.2f)\n", player.plane_x, player.plane_y);
