@@ -68,6 +68,7 @@ This page provides an index of all documented functions. Click on a function to 
 - 📂 player/init_player.c
   - [init_player](https://github.com/1Fr3aK2/Cub3d/wiki/init_player)
   - [set_player_direction](https://github.com/1Fr3aK2/Cub3d/wiki/set_player_direction)
+  - [set_directions](https://github.com/1Fr3aK2/Cub3d/wiki/set_directions)
 
 ## 📂 src/player
 
