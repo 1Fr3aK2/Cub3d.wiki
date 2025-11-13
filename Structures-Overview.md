@@ -89,9 +89,8 @@ Stores the player’s position, movement direction, and camera plane for raycast
 | `dir_x` | `float` | X component of the direction vector indicating where the player is facing. |
 | `dir_y` | `float` | Y component of the direction vector indicating where the player is facing. |
 | `plane_x` | `float` | X component of the camera plane vector, defining the field of view. |
-| `plane_y` | `float` | Y component of the camera plane vector, defining the field of view. |
 
-The direction vector (`dir_x`, `dir_y`) determines the player's facing direction, while the plane vector (`plane_x`, `plane_y`) defines the camera projection used for rendering.
+The direction vector (`dir_x`, `dir_y`) determines the player's facing direction, while the plane vector (`plane_x`) defines the camera projection used for rendering.
 
 ---
 
@@ -139,7 +138,6 @@ player.y = 3.5;
 player.dir_x = 0;
 player.dir_y = -1;
 player.plane_x = 0.66;
-player.plane_y = 0;
 
 t_mlx mlx = {0};
 mlx.mlx = mlx_init();
