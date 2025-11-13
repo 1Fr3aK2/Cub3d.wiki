@@ -19,6 +19,7 @@ This page provides an index of all documented functions. Click on a function to 
 
 - 📂 init.c
   - [init_struct](https://github.com/1Fr3aK2/Cub3d/wiki/init_struct)
+  - [data_s](https://github.com/1Fr3aK2/Cub3d/wiki/data_s)
 
 ## 📂 src/mlx
    
