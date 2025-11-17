@@ -23,7 +23,7 @@ It is responsible for initializing the core graphics components and linking even
 ### Initialization Steps
 
 1. **Validate the input pointer:**  
-   Checks whether the `data` pointer is `NULL`. If it is, the function exits immediately to prevent segmentation faults.
+   Checks whether the `data` pointer is `NULL`. If it is, the function returns immediately to avoid segmentation faults.
 
 2. **Initialize MLX connection:**  
    Calls `mlx_init()` to establish a connection with the X server (or equivalent system).  
@@ -37,16 +37,15 @@ It is responsible for initializing the core graphics components and linking even
    Calls `mlx_new_image()` to allocate a new image buffer for rendering frames.  
    If this step fails, it triggers [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "Error creating the image with mlx")`.
 
-5. **Store global data reference:**  
-   The line [`*data_s`](https://github.com/1Fr3aK2/Cub3d/wiki/data_s)`() = *data;` updates the global or static reference to the main `data` structure, allowing access to it from other parts of the program.
+5. **Set up event hooks:**  
+   - `KeyPress` → Calls [`handle_keypress`](https://github.com/1Fr3aK2/Cub3d/wiki/handle_keypress)`()` when a key is pressed.  
+   - `KeyRelease` → Calls [`handle_keyrelease`](https://github.com/1Fr3aK2/Cub3d/wiki/handle_keyrelease)`()` when a key is released.  
+   - `DestroyNotify` → Calls [`press_x`](https://github.com/1Fr3aK2/Cub3d/wiki/press_x)`()` when the user closes the window.
 
-6. **Set up rendering loop and hooks:**  
-   - Uses `mlx_loop_hook()` to register the [`render`](https://github.com/1Fr3aK2/Cub3d/wiki/render)`()` function, which will be called continuously to draw the game scene.  
-   - Uses `mlx_hook()` to bind events:
-     - `KeyPress`: Calls [`handle_keypress`](https://github.com/1Fr3aK2/Cub3d/wiki/handle_keypress)`()` when a key is pressed.  
-     - `DestroyNotify`: Calls [`press_x`](https://github.com/1Fr3aK2/Cub3d/wiki/press_x)`()` when the user closes the window.
+6. **Set up the rendering loop:**  
+   Uses `mlx_loop_hook()` to register [`render`](https://github.com/1Fr3aK2/Cub3d/wiki/render)`()`, which will be called continuously to draw the game scene.
 
-These hooks ensure smooth rendering updates and proper handling of user input and window-closing events.
+These steps ensure that the MLX system is fully initialized and ready to handle rendering and user input.
 
 ## ⚠️ Error Handling
 
@@ -56,7 +55,7 @@ These hooks ensure smooth rendering updates and proper handling of user input an
 | Window creation fails | Calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "Error creating the window with mlx")` |
 | Image creation fails | Calls [`exit_error`](https://github.com/1Fr3aK2/Cub3d/wiki/exit_error)`(data, "Error creating the image with mlx")` |
 
-Each error triggers a safe shutdown of the program to avoid crashes or memory leaks.
+---
 
 ## 💡 Example Usage
 
@@ -69,4 +68,4 @@ init_mlx(&data);
 // - data.mlx.mlx is initialized (MLX connection)
 // - data.mlx.win is created (game window)
 // - data.mlx.img.img is ready (image buffer for rendering)
-// Event hooks are registered for key input and window closing.
+// Event hooks are registered for key input, key release, window closing, and rendering loop.
