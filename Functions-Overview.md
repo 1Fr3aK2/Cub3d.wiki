@@ -11,8 +11,9 @@ This page provides an index of all documented functions. Click on a function to 
 
 ## 📂 src/hooks
 
-- 📂 hooks.c
+- 📂 keys.c
   - [handle_keypress](https://github.com/1Fr3aK2/Cub3d/wiki/handle_keypress)
+  - [handle_keyrelease](https://github.com/1Fr3aK2/Cub3d/wiki/handle_keyrelease)
   - [press_x](https://github.com/1Fr3aK2/Cub3d/wiki/press_x)
 
 ## 📂 src/init
