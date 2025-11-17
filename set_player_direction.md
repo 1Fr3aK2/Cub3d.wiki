@@ -1,49 +1,44 @@
 # 📝 set_player_direction
 
-Sets the player's facing direction and corresponding camera plane based on the given starting direction character (`'N'`, `'S'`, `'E'`, or `'W'`).
+Initializes the player’s facing direction using trigonometric values computed from a predefined angle based on the starting direction (`'N'`, `'S'`, `'E'`, or `'W'`).  
+This function configures the player orientation by calling `set_directions()` with the calculated cosine, sine, and angle values.
+
+---
 
 ## ⚙️ Parameters
 
-| Parameter | Type | Description |
-|------------|------|-------------|
-| `player` | `t_player*` | Pointer to the player structure whose direction will be initialized. |
-| `dir` | `char` | Character representing the player's starting direction (`'N'`, `'S'`, `'E'`, or `'W'`). |
+| Parameter | Type        | Description |
+|-----------|-------------|-------------|
+| `player`  | `t_player*` | Pointer to the player structure whose direction vectors will be initialized. |
+| `dir`     | `char`      | Character representing the starting direction (`'N'`, `'S'`, `'E'`, or `'W'`). |
+
+---
 
 ## 🔁 Returns
 
 | Return value | Description |
-|---------------|-------------|
-| `void` | This function does not return a value; it updates the player's direction and camera plane internally. |
+|--------------|-------------|
+| `void`       | This function does not return a value; it updates the player's direction internally. |
+
+---
 
 ## 📖 Description
 
-The `set_player_direction` function determines the player's initial **view direction** and **camera plane orientation** depending on the given direction character.  
-It calls the helper function [`set_directions`](https://github.com/1Fr3aK2/Cub3d/wiki/set_directions)`()` with parameters that define the player's direction vector (`dir_x`, `dir_y`) and the camera plane (`plane_x`, `plane_y`).
+The `set_player_direction` function determines the player’s initial **orientation angle** based on the direction character and uses trigonometric functions (`cos()` and `sin()`) to calculate the appropriate direction vector.  
 
-The orientation is set as follows:
+It then passes these computed values to the helper function [`set_directions`](https://github.com/1Fr3aK2/Cub3d/wiki/set_directions)`()` alongside the angle used for calculation.
 
-- `'N'` → Player faces **north** (upwards).  
-  - Direction: `(0, -1)`  
-  - Plane: `(0.66, 0)`  
-- `'S'` → Player faces **south** (downwards).  
-  - Direction: `(0, 1)`  
-  - Plane: `(-0.66, 0)`  
-- `'E'` → Player faces **east** (right).  
-  - Direction: `(1, 0)`  
-  - Plane: `(0, 0)`  
-- `'W'` → Player faces **west** (left).  
-  - Direction: `(-1, 0)`  
-  - Plane: `(0, 0)`  
+### Direction Angles Used
 
-This setup is essential for raycasting-based rendering, as it defines how the world is projected onto the screen from the player's perspective.
+| Direction | Angle Used      | Explanation |
+|----------|------------------|-------------|
+| `'N'`    | `3 * PI / 2`     | Facing upward (north) in radian-based orientation system. |
+| `'S'`    | `PI / 2`         | Facing downward (south). |
+| `'E'`    | `2 * PI`         | Facing east (full rotation → angle = 0 rad). |
+| `'W'`    | `PI`             | Facing west. |
 
-## 💡 Example Usage
+The cosine and sine of each angle compute the direction vector:
 
 ```c
-t_player player;
-
-// Set player facing north
-set_player_direction(&player, 'N');
-
-printf("Player Direction: (%.2f, %.2f)\n", player.dir_x, player.dir_y);
-printf("Camera Plane: (%.2f, %.2f)\n", player.plane_x, player.plane_y);
+cos(angle) → dir_x
+sin(angle) → dir_y
