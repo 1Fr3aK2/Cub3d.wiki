@@ -81,6 +81,9 @@ This page provides an index of all documented functions. Click on a function to 
   - [move_left](https://github.com/1Fr3aK2/Cub3d/wiki/move_left)
   - [move_right](https://github.com/1Fr3aK2/Cub3d/wiki/move_right)
   - [set_bit](https://github.com/1Fr3aK2/Cub3d/wiki/set_bit)
+  - [rotate_left](https://github.com/1Fr3aK2/Cub3d/wiki/rotate_left)
+  - [rotate_right](https://github.com/1Fr3aK2/Cub3d/wiki/rotate_right)
+  - [movements](https://github.com/1Fr3aK2/Cub3d/wiki/movements)
 
 ## 📂 src/textures
 
