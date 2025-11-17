@@ -1,7 +1,7 @@
 # 📝 set_player_direction
 
 Initializes the player’s facing direction using trigonometric values computed from a predefined angle based on the starting direction (`'N'`, `'S'`, `'E'`, or `'W'`).  
-This function configures the player orientation by calling `set_directions()` with the calculated cosine, sine, and angle values.
+This function configures the player orientation by calling [`set_directions´](https://github.com/1Fr3aK2/Cub3d/wiki/set_directions)´()` with the calculated cosine, sine, and angle values.
 
 ---
 
