@@ -19,12 +19,12 @@ Handles all player movement and rotation actions based on the currently active k
 The `movements` function processes the current keyboard input flags stored in `data->keys` and executes the corresponding movement or rotation functions.  
 It checks each direction/rotation bitmask and calls the appropriate handler:
 
-- **FORWARD** → `move_forward(data)`
-- **BACKWARDS** → `move_backward(data)`
-- **LEFT_S** → `move_left(data)`
-- **RIGHT_S** → `move_right(data)`
-- **TURN_L** → `rotate_left(data)`
-- **TURN_R** → `rotate_right(data)`
+- **FORWARD** → [`move_forward`](https://github.com/1Fr3aK2/Cub3d/wiki/move_forward)`(data)`
+- **BACKWARDS** → [`move_backward`](https://github.com/1Fr3aK2/Cub3d/wiki/move_backward)`(data)`
+- **LEFT_S** → [`move_left`](https://github.com/1Fr3aK2/Cub3d/wiki/move_left)`(data)`
+- **RIGHT_S** → [`move_right`](https://github.com/1Fr3aK2/Cub3d/wiki/move_right)`(data)`
+- **TURN_L** → [`rotate_left`](https://github.com/1Fr3aK2/Cub3d/wiki/rotate_left)`(data)`
+- **TURN_R** → [`rotate_right`](https://github.com/1Fr3aK2/Cub3d/wiki/rotate_right)`(data)`
 
 This function is typically called once per frame (e.g., inside the main loop or update loop) to ensure that player movement feels continuous and responsive.
 
