@@ -66,6 +66,7 @@ This page provides an index of all documented functions. Click on a function to 
 - 📂 map/init_map.c
   - [init_map](https://github.com/1Fr3aK2/Cub3d/wiki/init_map)
   - [set_fc_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/set_fc_rgb)
+  - [get_max_w](https://github.com/1Fr3aK2/Cub3d/wiki/get_max_w)
 
 - 📂 player/init_player.c
   - [init_player](https://github.com/1Fr3aK2/Cub3d/wiki/init_player)
