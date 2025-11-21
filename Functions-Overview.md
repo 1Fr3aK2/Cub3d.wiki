@@ -81,10 +81,37 @@ This page provides an index of all documented functions. Click on a function to 
   - [move_backward](https://github.com/1Fr3aK2/Cub3d/wiki/move_backward)
   - [move_left](https://github.com/1Fr3aK2/Cub3d/wiki/move_left)
   - [move_right](https://github.com/1Fr3aK2/Cub3d/wiki/move_right)
+
+- 📂 player/render_player.c
+  - [draw_player_pos](https://github.com/1Fr3aK2/Cub3d/wiki/draw_player_pos)
   - [set_bit](https://github.com/1Fr3aK2/Cub3d/wiki/set_bit)
   - [rotate_left](https://github.com/1Fr3aK2/Cub3d/wiki/rotate_left)
   - [rotate_right](https://github.com/1Fr3aK2/Cub3d/wiki/rotate_right)
   - [movements](https://github.com/1Fr3aK2/Cub3d/wiki/movements)
+
+## 📂 src/render
+
+- 📂 render/colors.c
+  - [set_rgb](https://github.com/1Fr3aK2/Cub3d/wiki/set_rgb)
+
+- 📂 render/minimap.c
+  - [draw_sq](https://github.com/1Fr3aK2/Cub3d/wiki/draw_sq)
+  - [condition](https://github.com/1Fr3aK2/Cub3d/wiki/condition)
+  - [draw_minimap](https://github.com/1Fr3aK2/Cub3d/wiki/draw_minimap)
+
+- 📂 render/paint.c
+  - [set_limits](https://github.com/1Fr3aK2/Cub3d/wiki/set_limits)
+  - [paint_init](https://github.com/1Fr3aK2/Cub3d/wiki/paint_init)
+  - [set_dimensions](https://github.com/1Fr3aK2/Cub3d/wiki/set_dimensions)
+
+- 📂 render/render.c
+  - [set_color](https://github.com/1Fr3aK2/Cub3d/wiki/set_color)
+  - [paint_bg](https://github.com/1Fr3aK2/Cub3d/wiki/paint_bg)
+  - [set_fc](https://github.com/1Fr3aK2/Cub3d/wiki/set_fc)
+  - [render](https://github.com/1Fr3aK2/Cub3d/wiki/render)
+
+- 📂 render/vertice.c
+  - [compass_setter](https://github.com/1Fr3aK2/Cub3d/wiki/compass_setter)
 
 ## 📂 src/textures
 
