@@ -96,7 +96,6 @@ This page provides an index of all documented functions. Click on a function to 
 
 - 📂 render/minimap.c
   - [draw_sq](https://github.com/1Fr3aK2/Cub3d/wiki/draw_sq)
-  - [condition](https://github.com/1Fr3aK2/Cub3d/wiki/condition)
   - [draw_minimap](https://github.com/1Fr3aK2/Cub3d/wiki/draw_minimap)
 
 - 📂 render/paint.c
@@ -106,8 +105,6 @@ This page provides an index of all documented functions. Click on a function to 
 
 - 📂 render/render.c
   - [set_color](https://github.com/1Fr3aK2/Cub3d/wiki/set_color)
-  - [paint_bg](https://github.com/1Fr3aK2/Cub3d/wiki/paint_bg)
-  - [set_fc](https://github.com/1Fr3aK2/Cub3d/wiki/set_fc)
   - [render](https://github.com/1Fr3aK2/Cub3d/wiki/render)
 
 - 📂 render/vertice.c
